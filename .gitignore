@@ -1,0 +1,14 @@
+# Do not commit datasets, archives, indexes, or secrets
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.gz
+*.db
+*.journal
+*.key
+*.pem
+.env
+.DS_Store
+Thumbs.db
